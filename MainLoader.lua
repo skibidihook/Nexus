@@ -1,9 +1,3 @@
---!nocheck
---!nolint UnknownGlobal
---!nolint DeprecatedGlobal
---!nolint BuiltinGlobalWrite
---!optimize 2
-
 local Games = {
     {
         Name = "Greenville",
