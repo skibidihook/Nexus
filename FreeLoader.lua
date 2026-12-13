@@ -15,10 +15,10 @@ local Games = {
     },
     {
         Name = "Mojave Valley",
-        Status = "Coming Soon",
-        GameIds = {},
-        PlaceIds = {},
-        Loader = "",
+        Status = "Active",
+        GameIds = { 8618660961 },
+        PlaceIds = { 94539932414164 },
+        Loader = "https://api.luarmor.net/files/v4/loaders/e4316f4ab1a2fc27e7c4c07ae950bc72.lua",
     },
     {
         Name = "Midnight Chasers",
