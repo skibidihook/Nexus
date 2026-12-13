@@ -8,10 +8,10 @@ local Games = {
     },
     {
         Name = "Roanoke",
-        Status = "Coming Soon",
-        GameIds = {},
-        PlaceIds = {},
-        Loader = "",
+        Status = "Active",
+        GameIds = { 850110028 },
+        PlaceIds = { 2418863943 },
+        Loader = "https://api.luarmor.net/files/v4/loaders/be0b86ee35d307c2ed23e3ec96aecfdb.lua",
     },
     {
         Name = "Mojave Valley",
