@@ -1,4 +1,4 @@
-local FreeForAll = true
+local FreeForAll = false
 
 local Games = {
     {
