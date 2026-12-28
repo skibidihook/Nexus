@@ -32,6 +32,12 @@ local Games = {
         PlaceIds = { 94539932414164 },
         Free = "e4316f4ab1a2fc27e7c4c07ae950bc72",
     },
+    {
+        Name = "Unstable SMP",
+        GameIds = { 10793323858 },
+        PlaceIds = { 75603789744443 },
+        Premium = "1ee066081faaa01d5856010b61547622",
+    },
 }
 
 local FreeKeyUrl = "https://ads.luarmor.net/get_key?for=-nIXRzeCGRuov"
