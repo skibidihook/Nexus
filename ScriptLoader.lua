@@ -18,7 +18,7 @@ local Games = {
         Name = "Bloxburg",
         GameIds = { 88070565 },
         PlaceIds = { 185655149 },
-        Premium = "f73cc28478673823813d31ed56cc086f",
+        Premium = "c566b8c472b316c866854f878de42c07",
     },
     {
         Name = "Roanoke",
