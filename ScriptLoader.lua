@@ -24,13 +24,13 @@ local Games = {
         Name = "Roanoke",
         GameIds = { 850110028 },
         PlaceIds = { 2418863943 },
-        Free = "be0b86ee35d307c2ed23e3ec96aecfdb",
+        Free = "bf1604de39a901274ded86cedd598b84",
     },
     {
         Name = "Mojave Valley",
         GameIds = { 8618660961 },
         PlaceIds = { 94539932414164 },
-        Free = "e4316f4ab1a2fc27e7c4c07ae950bc72",
+        Free = "bf1604de39a901274ded86cedd598b84",
     },
     {
         Name = "Unstable SMP",
