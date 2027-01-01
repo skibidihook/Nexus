@@ -37,6 +37,7 @@ local Games = {
         GameIds = { 10793323858 },
         PlaceIds = { 75603789744443 },
         Premium = "1ee066081faaa01d5856010b61547622",
+        Detected = true,
     },
     {
         Name = "Sovereign",
@@ -79,6 +80,11 @@ if not Entry then
     local Names = {}
     for Index, Supported in ipairs(Games) do Names[Index] = Supported.Name .. (Supported.Free and "" or " (premium)") end
     Notify("This game is not supported.\nSupported games: " .. table.concat(Names, ", "), IconError)
+    return
+end
+
+if Entry.Detected then
+    Notify(Entry.Name .. " is detected right now, so it's turned off to keep your account safe.\nWe'll post in the Discord when it's back.", IconError)
     return
 end
 
