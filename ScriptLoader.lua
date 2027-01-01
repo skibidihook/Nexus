@@ -38,6 +38,12 @@ local Games = {
         PlaceIds = { 75603789744443 },
         Premium = "1ee066081faaa01d5856010b61547622",
     },
+    {
+        Name = "Sovereign",
+        GameIds = { 10784618296 },
+        PlaceIds = { 97777940899593 },
+        Premium = "6828f2b8da6f7dd1d1fb131584be463e",
+    },
 }
 
 local FreeKeyUrl = "https://ads.luarmor.net/get_key?for=-nIXRzeCGRuov"
